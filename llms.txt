@@ -2,7 +2,7 @@
 
 > Slap Along is a free mobile browser game built around the comedy sketch "The Slap 2" (written by Adam Rozenbachs for the Australian TV sketch show Open Slather, 2015). Players watch the video and swing their phone like a slap every time a slap lands on screen; the phone's motion sensors detect the swing and score its timing and strength.
 
-- URL: https://the-slap-2.vercel.app/
+- URL: https://theslap.fun/
 - Price: free, no download or sign-up; runs in Safari (iPhone), Chrome (Android) and desktop browsers
 - Genre: motion-controlled rhythm / party game, single player
 - Source code: https://github.com/csfoo28/the-slap-2

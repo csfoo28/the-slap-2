@@ -45,7 +45,7 @@ Plain HTML/CSS/JS in a single page: no framework, no build step.
 - **Structured data:** JSON-LD `VideoGame` / `WebApplication` and `FAQPage`
 - **AI search (GEO):** an About / FAQ panel in the page's HTML (readable without running JavaScript), `llms.txt`, and `robots.txt` that explicitly allows GPTBot, ClaudeBot, PerplexityBot, Google-Extended and other AI crawlers
 
-The site URL `https://the-slap-2.vercel.app/` is written into `index.html`, `robots.txt`, `sitemap.xml` and `llms.txt`. Update all four if the domain changes.
+The site URL `https://theslap.fun/` is written into `index.html`, `robots.txt`, `sitemap.xml` and `llms.txt`. Update all four if the domain changes.
 
 ## Run locally
 
